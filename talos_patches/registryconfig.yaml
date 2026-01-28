@@ -1,0 +1,7 @@
+machine:
+  registries:
+    config:
+      harbor.internal.susbjorn.ninja:
+        auth:
+          username: admin
+          password: 1f19664fe87abc717ee5e43e77489d1e7897dc90626ee1d0e7a28ac066ebb6b7
